@@ -1,0 +1,17 @@
+# Ignore data folder
+data/
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore model checkpoints
+*.ckpt
+*.pt
+*.pth
+*.h5
+checkpoints/
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+EOF
